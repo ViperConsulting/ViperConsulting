@@ -11,6 +11,12 @@ with guardrails and human review built in from the start.
   workflows, Postgres row-level security and typed TypeScript samples. All of it runs offline on synthetic data, and the
   tests are in the repo.
 
+#### Recently shipped
+
+- Dec 2026: the portfolio README now lists the latest prototype releases (Viper PubPro™ 1.18.0, Viper-CPRS™ 1.5.0,
+  Viper Wardline™ 1.12.2, Viper BioSeq Search™ 1.8.0), each with a link to its public product page.
+- Dec 2026: four legal AI certificates earned (Harvey Academy, Thomson Reuters Legal Learning Hub, LexisNexis).
+
 #### Skills
 
 JavaScript / TypeScript · Python · Cloudflare Workers · n8n · Postgres / RLS · Claude + MCP · red-teaming
