@@ -13,8 +13,9 @@ with guardrails and human review built in from the start.
 
 #### Recently shipped
 
-- Dec 2026: the portfolio README now lists the latest prototype releases (Viper PubPro™ 1.18.0, Viper-CPRS™ 1.5.0,
-  Viper Wardline™ 1.12.2, Viper BioSeq Search™ 1.8.0), each with a link to its public product page.
+- Dec 2026: the portfolio README lists the latest prototype releases (Viper PubPro™ 1.19.2, Viper BioSeq Search™
+  1.10.12, Viper Wardline™ 1.12.9, Viper-CPRS™ 1.10.0), each linked to its public product page, and the newest weekly
+  purple-team count (65 cases: 43 offline, 22 live).
 - Dec 2026: four legal AI certificates earned (Harvey Academy, Thomson Reuters Legal Learning Hub, LexisNexis).
 
 #### Skills
